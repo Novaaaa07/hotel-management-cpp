@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.out
+bookings.txt
+history.txt
+config.txt
+receipt_*.html
+hotel_report.csv
